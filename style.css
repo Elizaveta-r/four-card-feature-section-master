@@ -182,7 +182,7 @@ main {
 .card__content {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 1.067rem;
 }
 
 .card__img {
